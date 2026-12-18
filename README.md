@@ -146,3 +146,7 @@ This project is an educational security prototype, not a production-ready defens
 ## License
 
 This project is licensed under the MIT License.
+
+## Dashboard Preview
+
+![LLM Prompt Injection Lab Dashboard](screenshots/llm-prompt-injection-dashboard.png)
